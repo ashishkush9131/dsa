@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Intersection of Two Arrays](./LeetCode/Easy/Intersection%20of%20Two%20Arrays) - *Easy*
 - [Minimum Sum Of Four Digit Number After Splitting Digits](./LeetCode/Easy/Minimum%20Sum%20Of%20Four%20Digit%20Number%20After%20Splitting%20Digits) - *Easy*
 - [Find the Highest Altitude](./LeetCode/Easy/Find%20the%20Highest%20Altitude) - *Easy*
 - [Count Hills And Valleys In An Array](./LeetCode/Easy/Count%20Hills%20And%20Valleys%20In%20An%20Array) - *Easy*
