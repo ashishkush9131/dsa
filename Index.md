@@ -15,3 +15,6 @@ All solved problems organized by pattern/category.
 
 ## Binary Search
 - [Search a 2D Matrix](./LeetCode/Medium/Search%20a%202D%20Matrix) - *Medium*
+
+## Math & Geometry
+- [Palindrome Number](./LeetCode/Easy/Palindrome%20Number) - *Easy*
