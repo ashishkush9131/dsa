@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Counting Words With a Given Prefix](./LeetCode/Easy/Counting%20Words%20With%20a%20Given%20Prefix) - *Easy*
 - [First Missing Positive](./LeetCode/Hard/First%20Missing%20Positive) - *Hard*
 - [Plus One](./LeetCode/Easy/Plus%20One) - *Easy*
 - [Intersection of Two Arrays](./LeetCode/Easy/Intersection%20of%20Two%20Arrays) - *Easy*
