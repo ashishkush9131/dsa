@@ -4,6 +4,7 @@ All solved problems organized by pattern/category.
 
 
 ## Arrays & Hashing
+- [Q1. Sum of Integer Scores](./LeetCode/Easy/Q1%20Sum%20of%20Integer%20Scores) - *Easy*
 - [Reverse String](./LeetCode/Easy/Reverse%20String) - *Easy*
 - [Maximum Number of Words Found in Sentences](./LeetCode/Easy/Maximum%20Number%20of%20Words%20Found%20in%20Sentences) - *Easy*
 - [Capitalize the Title](./LeetCode/Easy/Capitalize%20the%20Title) - *Easy*
